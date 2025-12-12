@@ -1,0 +1,28 @@
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\bin\Debug\net8.0\Design Pattern Showcase.exe
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\bin\Debug\net8.0\Design Pattern Showcase.deps.json
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\bin\Debug\net8.0\Design Pattern Showcase.runtimeconfig.json
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\bin\Debug\net8.0\Design Pattern Showcase.dll
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\bin\Debug\net8.0\Design Pattern Showcase.pdb
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\obj\Debug\net8.0\Design Pattern Showcase.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\obj\Debug\net8.0\Design Pattern Showcase.AssemblyInfoInputs.cache
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\obj\Debug\net8.0\Design Pattern Showcase.AssemblyInfo.cs
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\obj\Debug\net8.0\Design Pattern Showcase.csproj.CoreCompileInputs.cache
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\obj\Debug\net8.0\Design Pattern Showcase.dll
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\obj\Debug\net8.0\refint\Design Pattern Showcase.dll
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\obj\Debug\net8.0\Design Pattern Showcase.pdb
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\obj\Debug\net8.0\Design Pattern Showcase.genruntimeconfig.cache
+C:\Users\Nick Mipro\OneDrive - Loyola University New Orleans\Fall 25\Lang\Final\Design Pattern Showcase\obj\Debug\net8.0\ref\Design Pattern Showcase.dll
+E:\Community\FinalMiproDesginShowcase\src\bin\Debug\net8.0\Design Pattern Showcase.exe
+E:\Community\FinalMiproDesginShowcase\src\bin\Debug\net8.0\Design Pattern Showcase.deps.json
+E:\Community\FinalMiproDesginShowcase\src\bin\Debug\net8.0\Design Pattern Showcase.runtimeconfig.json
+E:\Community\FinalMiproDesginShowcase\src\bin\Debug\net8.0\Design Pattern Showcase.dll
+E:\Community\FinalMiproDesginShowcase\src\bin\Debug\net8.0\Design Pattern Showcase.pdb
+E:\Community\FinalMiproDesginShowcase\src\obj\Debug\net8.0\Design Pattern Showcase.GeneratedMSBuildEditorConfig.editorconfig
+E:\Community\FinalMiproDesginShowcase\src\obj\Debug\net8.0\Design Pattern Showcase.AssemblyInfoInputs.cache
+E:\Community\FinalMiproDesginShowcase\src\obj\Debug\net8.0\Design Pattern Showcase.AssemblyInfo.cs
+E:\Community\FinalMiproDesginShowcase\src\obj\Debug\net8.0\Design Pattern Showcase.csproj.CoreCompileInputs.cache
+E:\Community\FinalMiproDesginShowcase\src\obj\Debug\net8.0\Design Pattern Showcase.dll
+E:\Community\FinalMiproDesginShowcase\src\obj\Debug\net8.0\refint\Design Pattern Showcase.dll
+E:\Community\FinalMiproDesginShowcase\src\obj\Debug\net8.0\Design Pattern Showcase.pdb
+E:\Community\FinalMiproDesginShowcase\src\obj\Debug\net8.0\Design Pattern Showcase.genruntimeconfig.cache
+E:\Community\FinalMiproDesginShowcase\src\obj\Debug\net8.0\ref\Design Pattern Showcase.dll
